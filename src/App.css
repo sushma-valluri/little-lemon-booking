@@ -1,0 +1,107 @@
+/* 🌈 Background */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f4ce14, #ee9972, #495e57);
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #495e57;
+  padding: 10px 20px;
+}
+
+.nav-logo {
+  width: 60px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* MAIN */
+.container {
+  text-align: center;
+  padding: 40px;
+}
+
+/* LOGO CENTER */
+.logo {
+  width: 120px;
+  margin-bottom: 10px;
+}
+
+/* TEXT */
+.title {
+  color: white;
+  font-size: 40px;
+}
+
+.subtitle {
+  color: white;
+  margin-bottom: 20px;
+}
+
+/* FORM */
+form {
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  width: 320px;
+
+  display: grid;
+  gap: 10px;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+label {
+  text-align: left;
+  font-weight: bold;
+}
+
+input,
+select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* BUTTON */
+button {
+  background-color: #495e57;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #333;
+}
+
+button:disabled {
+  background-color: grey;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #495e57;
+  color: white;
+  margin-top: 30px;
+}
